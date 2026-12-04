@@ -1,1 +1,9 @@
-/* В этом файле будут храниться все значения переменных в исходном состоянии, а так же их изменения в зависимости от ширины устройства */
+:root {
+  --main-font: Inter, sans-serif;
+  --accent-font: "Press Start 2P", fantasy;
+  --text-color: #000;
+  --background-color: #fff;
+  --label-outline: #fff;
+  --heart-fill: #ff0000;
+  --content-width: min(100%, 700px);
+}

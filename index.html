@@ -4,6 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Закрывающий тег</title>
+    <link rel="icon" href="./svg/disk.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="./fonts/fonts.css" />
     <link rel="stylesheet" href="./styles/variables.css" />
     <link rel="stylesheet" href="./styles/globals.css" />
@@ -11,8 +12,137 @@
     <link rel="stylesheet" href="./styles/animations.css" />
   </head>
   <body class="page">
-    <header class="header"></header>
-    <main></main>
+    <header class="header">
+      <span class="header__logo" aria-hidden="true">&lt;/HTML&gt;</span>
+      <h1 class="header__title">Закрывающий тег</h1>
+    </header>
+    <main class="main">
+      <article class="card">
+        <h2 class="card__title">Фритрек и нулевой спринт: Подготовка к работе</h2>
+        <div class="card__image-container">
+          <img class="card__image card__image--1" src="./images/stage-1.svg" alt="Стилизованный пейзаж, иллюстрация этапа «Старт»" loading="eager" />
+          <span class="card__label" aria-hidden="true">Старт</span>
+        </div>
+        <div class="card__content">
+          <p>Начало обучения и знакомство с инструментами.</p>
+          <div class="card__actions">
+            <button type="button" class="card__icon-button" aria-label="Отметить карточку" aria-pressed="false"><svg class="like-icon" viewBox="0 0 39 36" width="39" height="36" aria-hidden="true"><g class="heart"><path class="contour" d="M3 9h3V6h9v3h3v3h3V9h3V6h9v3h3v12h-3v3h-3v3h-3v3h-3v3h-9v-3h-3v-3H9v-3H6v-3H3z"/><path class="main-body" d="M6 9h9v3h3v3h3v-3h3V9h9v12h-3v3h-3v3h-3v3h-9v-3h-3v-3H9v-3H6z"/><path class="core" d="M12 15h6v3h3v-3h6v6h-3v3h-3v3h-3v-3h-3v-3h-3z"/></g><path class="sparks" d="M0 5h3m12-3h3m9 0h3m6 3h3M0 28h3m33 0h3" stroke="red" stroke-width="2"/></svg></button>
+            <button type="button" class="button card__like-button"><span class="button__text">Like</span></button>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <h2 class="card__title">1 спринт: Я — чистый лист</h2>
+        <div class="card__image-container">
+          <img class="card__image card__image--2" src="./images/stage-2.svg" alt="Стилизованный пейзаж, иллюстрация этапа «Первый шаг»" loading="lazy" />
+          <span class="card__label" aria-hidden="true">Первый шаг</span>
+        </div>
+        <div class="card__content">
+          <p>Первые страницы из HTML и CSS.</p>
+          <div class="card__actions">
+            <button type="button" class="card__icon-button" aria-label="Отметить карточку" aria-pressed="false"><svg class="like-icon" viewBox="0 0 39 36" width="39" height="36" aria-hidden="true"><g class="heart"><path class="contour" d="M3 9h3V6h9v3h3v3h3V9h3V6h9v3h3v12h-3v3h-3v3h-3v3h-3v3h-9v-3h-3v-3H9v-3H6v-3H3z"/><path class="main-body" d="M6 9h9v3h3v3h3v-3h3V9h9v12h-3v3h-3v3h-3v3h-9v-3h-3v-3H9v-3H6z"/><path class="core" d="M12 15h6v3h3v-3h6v6h-3v3h-3v3h-3v-3h-3v-3h-3z"/></g><path class="sparks" d="M0 5h3m12-3h3m9 0h3m6 3h3M0 28h3m33 0h3" stroke="red" stroke-width="2"/></svg></button>
+            <button type="button" class="button card__like-button"><span class="button__text">Like</span></button>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <h2 class="card__title">1 спринт: А если не получится?</h2>
+        <div class="card__image-container">
+          <img class="card__image card__image--3" src="./images/stage-3.svg" alt="Стилизованный пейзаж, иллюстрация этапа «Поиск»" loading="lazy" />
+          <span class="card__label" aria-hidden="true">Поиск</span>
+        </div>
+        <div class="card__content">
+          <p>Разбор ошибок через небольшие эксперименты.</p>
+          <div class="card__actions">
+            <button type="button" class="card__icon-button" aria-label="Отметить карточку" aria-pressed="false"><svg class="like-icon" viewBox="0 0 39 36" width="39" height="36" aria-hidden="true"><g class="heart"><path class="contour" d="M3 9h3V6h9v3h3v3h3V9h3V6h9v3h3v12h-3v3h-3v3h-3v3h-3v3h-9v-3h-3v-3H9v-3H6v-3H3z"/><path class="main-body" d="M6 9h9v3h3v3h3v-3h3V9h9v12h-3v3h-3v3h-3v3h-9v-3h-3v-3H9v-3H6z"/><path class="core" d="M12 15h6v3h3v-3h6v6h-3v3h-3v3h-3v-3h-3v-3h-3z"/></g><path class="sparks" d="M0 5h3m12-3h3m9 0h3m6 3h3M0 28h3m33 0h3" stroke="red" stroke-width="2"/></svg></button>
+            <button type="button" class="button card__like-button"><span class="button__text">Like</span></button>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <h2 class="card__title">2 спринт: Погоня за идеалом</h2>
+        <div class="card__image-container">
+          <img class="card__image card__image--4" src="./images/stage-4.svg" alt="Стилизованный пейзаж, иллюстрация этапа «Точность»" loading="lazy" />
+          <span class="card__label" aria-hidden="true">Точность</span>
+        </div>
+        <div class="card__content">
+          <p>Работа с деталями макета и адаптивностью.</p>
+          <div class="card__actions">
+            <button type="button" class="card__icon-button" aria-label="Отметить карточку" aria-pressed="false"><svg class="like-icon" viewBox="0 0 39 36" width="39" height="36" aria-hidden="true"><g class="heart"><path class="contour" d="M3 9h3V6h9v3h3v3h3V9h3V6h9v3h3v12h-3v3h-3v3h-3v3h-3v3h-9v-3h-3v-3H9v-3H6v-3H3z"/><path class="main-body" d="M6 9h9v3h3v3h3v-3h3V9h9v12h-3v3h-3v3h-3v3h-9v-3h-3v-3H9v-3H6z"/><path class="core" d="M12 15h6v3h3v-3h6v6h-3v3h-3v3h-3v-3h-3v-3h-3z"/></g><path class="sparks" d="M0 5h3m12-3h3m9 0h3m6 3h3M0 28h3m33 0h3" stroke="red" stroke-width="2"/></svg></button>
+            <button type="button" class="button card__like-button"><span class="button__text">Like</span></button>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <h2 class="card__title">2 спринт: О тех, кто рядом</h2>
+        <div class="card__image-container">
+          <img class="card__image card__image--5" src="./images/stage-5.svg" alt="Стилизованный пейзаж, иллюстрация этапа «Поддержка»" loading="lazy" />
+          <span class="card__label" aria-hidden="true">Поддержка</span>
+        </div>
+        <div class="card__content">
+          <p>Обратная связь помогает увидеть пропущенные детали.</p>
+          <div class="card__actions">
+            <button type="button" class="card__icon-button" aria-label="Отметить карточку" aria-pressed="false"><svg class="like-icon" viewBox="0 0 39 36" width="39" height="36" aria-hidden="true"><g class="heart"><path class="contour" d="M3 9h3V6h9v3h3v3h3V9h3V6h9v3h3v12h-3v3h-3v3h-3v3h-3v3h-9v-3h-3v-3H9v-3H6v-3H3z"/><path class="main-body" d="M6 9h9v3h3v3h3v-3h3V9h9v12h-3v3h-3v3h-3v3h-9v-3h-3v-3H9v-3H6z"/><path class="core" d="M12 15h6v3h3v-3h6v6h-3v3h-3v3h-3v-3h-3v-3h-3z"/></g><path class="sparks" d="M0 5h3m12-3h3m9 0h3m6 3h3M0 28h3m33 0h3" stroke="red" stroke-width="2"/></svg></button>
+            <button type="button" class="button card__like-button"><span class="button__text">Like</span></button>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <h2 class="card__title">3 спринт: Обходные стратегии</h2>
+        <div class="card__image-container">
+          <img class="card__image card__image--6" src="./images/stage-6.svg" alt="Стилизованный пейзаж, иллюстрация этапа «Эксперимент»" loading="lazy" />
+          <span class="card__label" aria-hidden="true">Эксперимент</span>
+        </div>
+        <div class="card__content">
+          <p>Одна и та же задача может иметь несколько решений.</p>
+          <div class="card__actions">
+            <button type="button" class="card__icon-button" aria-label="Отметить карточку" aria-pressed="false"><svg class="like-icon" viewBox="0 0 39 36" width="39" height="36" aria-hidden="true"><g class="heart"><path class="contour" d="M3 9h3V6h9v3h3v3h3V9h3V6h9v3h3v12h-3v3h-3v3h-3v3h-3v3h-9v-3h-3v-3H9v-3H6v-3H3z"/><path class="main-body" d="M6 9h9v3h3v3h3v-3h3V9h9v12h-3v3h-3v3h-3v3h-9v-3h-3v-3H9v-3H6z"/><path class="core" d="M12 15h6v3h3v-3h6v6h-3v3h-3v3h-3v-3h-3v-3h-3z"/></g><path class="sparks" d="M0 5h3m12-3h3m9 0h3m6 3h3M0 28h3m33 0h3" stroke="red" stroke-width="2"/></svg></button>
+            <button type="button" class="button card__like-button"><span class="button__text">Like</span></button>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <h2 class="card__title">3 спринт: Когда опускаются руки</h2>
+        <div class="card__image-container">
+          <img class="card__image card__image--7" src="./images/stage-7.svg" alt="Стилизованный пейзаж, иллюстрация этапа «Терпение»" loading="lazy" />
+          <span class="card__label" aria-hidden="true">Терпение</span>
+        </div>
+        <div class="card__content">
+          <p>Сложную вёрстку удобнее проверять по частям.</p>
+          <div class="card__actions">
+            <button type="button" class="card__icon-button" aria-label="Отметить карточку" aria-pressed="false"><svg class="like-icon" viewBox="0 0 39 36" width="39" height="36" aria-hidden="true"><g class="heart"><path class="contour" d="M3 9h3V6h9v3h3v3h3V9h3V6h9v3h3v12h-3v3h-3v3h-3v3h-3v3h-9v-3h-3v-3H9v-3H6v-3H3z"/><path class="main-body" d="M6 9h9v3h3v3h3v-3h3V9h9v12h-3v3h-3v3h-3v3h-9v-3h-3v-3H9v-3H6z"/><path class="core" d="M12 15h6v3h3v-3h6v6h-3v3h-3v3h-3v-3h-3v-3h-3z"/></g><path class="sparks" d="M0 5h3m12-3h3m9 0h3m6 3h3M0 28h3m33 0h3" stroke="red" stroke-width="2"/></svg></button>
+            <button type="button" class="button card__like-button"><span class="button__text">Like</span></button>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <h2 class="card__title">«Сейчас я здесь»</h2>
+        <div class="card__image-container">
+          <img class="card__image card__image--8" src="./images/stage-8.svg" alt="Стилизованный пейзаж, иллюстрация этапа «Итог»" loading="lazy" />
+          <span class="card__label" aria-hidden="true">Итог</span>
+        </div>
+        <div class="card__content">
+          <p>Из разметки, стилей и интерактивности складывается готовый интерфейс.</p>
+          <div class="card__actions">
+            <button type="button" class="card__icon-button" aria-label="Отметить карточку" aria-pressed="false"><svg class="like-icon" viewBox="0 0 39 36" width="39" height="36" aria-hidden="true"><g class="heart"><path class="contour" d="M3 9h3V6h9v3h3v3h3V9h3V6h9v3h3v12h-3v3h-3v3h-3v3h-3v3h-9v-3h-3v-3H9v-3H6v-3H3z"/><path class="main-body" d="M6 9h9v3h3v3h3v-3h3V9h9v12h-3v3h-3v3h-3v3h-9v-3h-3v-3H9v-3H6z"/><path class="core" d="M12 15h6v3h3v-3h6v6h-3v3h-3v3h-3v-3h-3v-3h-3z"/></g><path class="sparks" d="M0 5h3m12-3h3m9 0h3m6 3h3M0 28h3m33 0h3" stroke="red" stroke-width="2"/></svg></button>
+            <button type="button" class="button card__like-button"><span class="button__text">Like</span></button>
+          </div>
+        </div>
+      </article>
+      <button type="button" class="button save-button" onclick="document.getElementById('save-dialog').showModal()">
+        <img class="save-button__icon" src="./svg/disk.svg" alt="" width="21" height="21" />
+        <span class="button__text">Сохранить на память</span>
+      </button>
+    </main>
+    <dialog class="save-dialog" id="save-dialog" aria-labelledby="save-title">
+      <div class="save-dialog__prompt">
+        <img src="./svg/disk.svg" alt="" width="39" height="39" />
+        <p id="save-title">Вставьте дискету, чтобы продолжить</p>
+      </div>
+      <form method="dialog">
+        <button class="button" type="submit"><span class="button__text">ОК</span></button>
+      </form>
+    </dialog>
     <script src="./scripts/like.js"></script>
   </body>
 </html>
